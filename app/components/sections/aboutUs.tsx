@@ -30,7 +30,7 @@ export default function AboutUs() {
     };
 
     return(
-        <div className="flex flex-col items-center justify-between bg-[#677a40] px-[10vw] sm:px-[15vw] md:px-[20vw] lg:px-[26vw] py-[10vh]">
+        <div className="flex flex-col items-center justify-between bg-[#677a40] px-[3vw] sm:px-[15vw] md:px-[20vw] lg:px-[26vw] py-[10vh]">
             <div className={`grid grid-cols-1 grid-rows-[auto_auto_auto] bg-[#576936] ${border_type("in")}`}>
                 <div className="flex items-center justify-between p-5">
                     <h6>Hi and welcome!</h6>

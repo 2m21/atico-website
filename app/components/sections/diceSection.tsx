@@ -17,7 +17,7 @@ export default function DiceSection() {
                 </div>
             </div>
             <div className="flex items-center justify-center gap-6 w-screen">
-                <video autoPlay muted loop className={`h-auto w-[90vw] sm:w-[80vw] lg:w-[60vw] object-cover ${border_type("in")}`}>
+                <video autoPlay muted loop playsInline className={`h-auto w-[90vw] sm:w-[80vw] lg:w-[60vw] object-cover ${border_type("in")}`}>
                     <source src="https://sb1vyq0qdx.ufs.sh/f/r6ImCN0Io8R9u8IQ1zXGBr2doCJb8DlZFxnpVmt5W1YjyNg9" type="video/mp4"/>
                 </video>
             </div>

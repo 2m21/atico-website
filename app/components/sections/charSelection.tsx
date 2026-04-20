@@ -70,7 +70,7 @@ export default function CharSelection() {
                 ))}
             </div>
         </div>
-        <div className='grid grid-cols-1 grid-rows-[auto_auto] md:grid-cols-2 md:grid-row-1 gap-5 w-full px-[10vw] md:px-[5vw] lg:px-[12vw] xl:px-[15vw]'>
+        <div className='grid grid-cols-1 grid-rows-[auto_auto] md:grid-cols-2 md:grid-row-1 gap-5 w-full px-[3vw] md:px-[5vw] lg:px-[12vw] xl:px-[15vw]'>
             <div className={`relative flex w-full h-auto min-h-[360px] items-center justify-center overflow-hidden bg-[var(--slate-800)] ${border_type("in")}`}>
                 <motion.img
                 src={chars[char].gif}
@@ -112,7 +112,7 @@ export default function CharSelection() {
                     </div>
                 </div>
                 <div className={`flex flex-col p-5 gap-3 justify-start items-start bg-[var(--slate-600)] h-fit w-full ${border_type("out")}`}>
-                    <div className='flex flex-row md:flex-col lg:flex-row gap-3 items-center justify-center w-full'>
+                    <div className='flex flex-col sm:flex-row md:flex-col lg:flex-row gap-3 items-center justify-center w-full'>
                         <div className="w-full lg:flex-1" onClick={handleNextChar}>
                             <MainButton color='slate' left_img="/arrow-left.svg" text="Previous Character" type="fill"/>
                         </div>

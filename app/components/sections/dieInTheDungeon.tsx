@@ -12,7 +12,7 @@ export default function DieInTheDungeon() {
 
     return(
         <div id="die-in-the-dungeon" className="bg-[var(--slate-800)] h-fit flex flex-col gap-5 py-20 items-center justify-center px-[3vw] sm:px-[5vw] md:px-[8vw] lg:px-[15vw]">
-            <video autoPlay muted loop
+            <video autoPlay muted loop playsInline
             className={`h-full w-full object-cover ${border_type("in")}`}>
                 <source src="https://sb1vyq0qdx.ufs.sh/f/r6ImCN0Io8R9K9rjnnoCW9JguT0x35vFeZtPUD8yMqz67cBn" type="video/mp4"/>
             </video>
