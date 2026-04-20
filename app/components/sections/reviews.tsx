@@ -1,6 +1,3 @@
-'use client'
-import { useState, useEffect } from 'react'
-
 import ReviewCard from "../cards/reviewCard"
 
 interface review {
@@ -34,24 +31,7 @@ const border_type = (type: "out" | "in") => {
     }
 };
 
-export default function Reviews() {
-
-    const [iterations, setIterations] = useState<2 | 4 | 6>(() => {
-        if (window.innerWidth > 1024) return 6;
-        if (window.innerWidth > 640) return 4;
-        return 2;
-    });
-
-    useEffect(() => {
-        const handleResize = () => {
-            if (window.innerWidth > 1024) setIterations(6);
-            else if (window.innerWidth > 640) setIterations(4);
-            else setIterations(2);
-        };
-
-        window.addEventListener("resize", handleResize);
-        return () => window.removeEventListener("resize", handleResize);
-    }, []);
+export default function Reviews() {  
 
     return(
         <div className="relative flex flex-col gap-2 items-center justify-center bg-[var(--slate-700)]">
@@ -60,11 +40,24 @@ export default function Reviews() {
             <span className="absolute h-full w-[15vh] bg-linear-to-r from-[var(--slate-700)] to-transparent top-0 left-0"></span>
             <span className="absolute h-full w-[15vh] bg-linear-to-l from-[var(--slate-700)] to-transparent top-0 right-0"></span>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 grid-rows-2 gap-2 px-2 pt-2 w-screen h-[50vh]">
-                {Array(iterations).fill(null).map((_, i:number) => (
-                    <div key={i} className="w-full h-full">
-                        <ReviewCard color="yellow" review_author={review_data[i].author} review_time={review_data[i].time} review_title={review_data[i].title}/>
-                    </div>
-                ))}
+                <div className="w-full h-full">
+                    <ReviewCard color="yellow" review_author={review_data[0].author} review_time={review_data[0].time} review_title={review_data[0].title}/>
+                </div>
+                <div className="w-full h-full">
+                    <ReviewCard color="yellow" review_author={review_data[1].author} review_time={review_data[1].time} review_title={review_data[1].title}/>
+                </div>
+                <div className="w-full h-full hidden sm:block">
+                    <ReviewCard color="yellow" review_author={review_data[2].author} review_time={review_data[2].time} review_title={review_data[2].title}/>
+                </div>
+                <div className="w-full h-full hidden sm:block">
+                    <ReviewCard color="yellow" review_author={review_data[3].author} review_time={review_data[3].time} review_title={review_data[3].title}/>
+                </div>
+                <div className="w-full h-full hidden lg:block">
+                    <ReviewCard color="yellow" review_author={review_data[4].author} review_time={review_data[4].time} review_title={review_data[4].title}/>
+                </div>
+                <div className="w-full h-full hidden lg:block">
+                    <ReviewCard color="yellow" review_author={review_data[5].author} review_time={review_data[5].time} review_title={review_data[5].title}/>
+                </div>
             </div>
             <div className="grid grid-cols-1 lg:grid-cols-3 grid-rows-1 gap-2 px-2 w-screen h-[25vh]">
                 <div className="w-full h-full hidden lg:block">
@@ -79,11 +72,24 @@ export default function Reviews() {
                 </div>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 grid-rows-2 gap-2 px-2 pb-2 w-screen h-[50vh]">
-                {Array(iterations).fill(null).map((_, i:number) => (
-                    <div key={i + 8} className="w-full h-full">
-                        <ReviewCard color="yellow" review_author={review_data[i + 8].author} review_time={review_data[i + 8].time} review_title={review_data[i + 8].title}/>
-                    </div>
-                ))}
+                                <div className="w-full h-full">
+                    <ReviewCard color="yellow" review_author={review_data[8].author} review_time={review_data[8].time} review_title={review_data[8].title}/>
+                </div>
+                <div className="w-full h-full">
+                    <ReviewCard color="yellow" review_author={review_data[9].author} review_time={review_data[9].time} review_title={review_data[9].title}/>
+                </div>
+                <div className="w-full h-full hidden sm:block">
+                    <ReviewCard color="yellow" review_author={review_data[10].author} review_time={review_data[10].time} review_title={review_data[10].title}/>
+                </div>
+                <div className="w-full h-full hidden sm:block">
+                    <ReviewCard color="yellow" review_author={review_data[11].author} review_time={review_data[11].time} review_title={review_data[11].title}/>
+                </div>
+                <div className="w-full h-full hidden lg:block">
+                    <ReviewCard color="yellow" review_author={review_data[12].author} review_time={review_data[12].time} review_title={review_data[12].title}/>
+                </div>
+                <div className="w-full h-full hidden lg:block">
+                    <ReviewCard color="yellow" review_author={review_data[13].author} review_time={review_data[13].time} review_title={review_data[13].title}/>
+                </div>
             </div>
         </div>
     )
