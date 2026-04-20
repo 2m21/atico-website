@@ -3,6 +3,7 @@ import { motion } from 'motion/react';
 import { useState, useEffect } from 'react'
 import MainButton from "../buttons/mainButton"
 import Badge from '../badges/badge';
+import MovingIcon from '../extra/movingIcon';
 
 const border_type = (type: "out" | "in") => {
     if(type === "in") {
@@ -59,23 +60,15 @@ export default function CharSelection() {
         <div className="h-15 w-screen mb-20">
             <img src="transition-6.svg" className="object-cover h-full w-full"/>
         </div>
-        <div className='flex flex-col gap-6 justify-start items-center mb-8'>
+        <div className='flex flex-col gap-4 justify-start items-center mb-8'>
             <h4 className='w-[80vw] md:w-[60vw] lg:w-[40vw]'>CHOOSE YOUR <span className='text-[var(--yellow-100)]'>HEROE</span> AND START THE ADVENTURE!</h4>
-            <motion.div
-            className='flex gap-5 items-center justify-center'
-            variants={{
-                        up:{
-                            y: -8,
-                        },
-                        down:{
-                            y: 0,
-                        }
-                    }}
-                    animate={move ? "up" : "down"}
-                    transition={{duration: 1, ease: [.5,0,0,1]}}
-            >
-                {Array(8).fill(null).map((_, i : number) => <img src="/double-arrow.svg" key={i} className='h-5'/>)}
-            </motion.div>
+            <div className='flex gap-5 items-center justify-center'>
+                {Array(8).fill(null).map((_, i : number) => (
+                    <div key={i}>
+                        <MovingIcon size={5} icon="big_chevron_down" axis="y"/>
+                    </div>
+                ))}
+            </div>
         </div>
         <div className='grid grid-cols-1 grid-rows-[auto_auto] md:grid-cols-2 md:grid-row-1 gap-5 w-full px-[10vw] md:px-[5vw] lg:px-[12vw] xl:px-[15vw]'>
             <div className={`relative flex w-full h-auto min-h-[360px] items-center justify-center overflow-hidden bg-[var(--slate-800)] ${border_type("in")}`}>
@@ -94,7 +87,7 @@ export default function CharSelection() {
                 <div className={`flex flex-col gap-3 justify-start items-start bg-[var(--slate-800)] h-fit w-full ${border_type("in")}`}>
                     <div className='flex justify-between items-center w-full p-5'>
                         <h4>{chars[char].name}</h4>
-                        <Badge color="green" text={chars[char].hp}/>
+                        <Badge color="green" text={chars[char].hp} img="/big-heart-white.svg"/>
                     </div>
                     <div className='flex flex-col gap-0 items-start justify-start w-full py-3 px-5 bg-[var(--slate-700)]'>
                         <p className='text-[var(--slate-50)] text-lg'>Starting dice:</p>
@@ -121,14 +114,14 @@ export default function CharSelection() {
                 <div className={`flex flex-col p-5 gap-3 justify-start items-start bg-[var(--slate-600)] h-fit w-full ${border_type("out")}`}>
                     <div className='flex flex-row md:flex-col lg:flex-row gap-3 items-center justify-center w-full'>
                         <div className="w-full lg:flex-1" onClick={handleNextChar}>
-                            <MainButton color='slate' img="/caret-left.svg" text="Previous Character" type="fill"/>
+                            <MainButton color='slate' left_img="/arrow-left.svg" text="Previous Character" type="fill"/>
                         </div>
                         <div className="w-full lg:flex-1" onClick={handlePrevChar}>
-                            <MainButton color='slate' img="/caret-right.svg" text="Next Character" type="fill"/>
+                            <MainButton color='slate' right_img="/arrow-right.svg" text="Next Character" type="fill"/>
                         </div>
                     </div>
                     <div className='w-full'>
-                        <MainButton text="Start the adventure" color='yellow' img="/steam.svg" link="www.google.com" type="fill"/>
+                        <MainButton text="Start the adventure" color='yellow' left_img="/steam.svg" link="https://store.steampowered.com/app/2026820/Die_in_the_Dungeon/" type="fill"/>
                     </div>
                 </div>
             </div>

@@ -6,11 +6,13 @@ interface props {
     link?: string,
     text?: string,
     color: "yellow" | "slate",
-    img?: string,
+    left_img?: string,
+    right_img?: string,
     type?: "fit" | "fill",
+    link_mode?: "same_page",
 }
 
-export default function MainButton({link, text, color, img, type}: props) {
+export default function MainButton({link, text, color, left_img, right_img, type, link_mode}: props) {
     
     interface color_selector_props {
         id: string,
@@ -135,7 +137,7 @@ export default function MainButton({link, text, color, img, type}: props) {
     };
 
     return(
-        <a href={link} target="_blank">
+        <a href={link} target={link_mode === "same_page" ? "_self" : "_blank"}>
     <motion.div
     onMouseEnter={handleMouseEnter}
     onMouseLeave={handleMouseLeave}
@@ -182,8 +184,9 @@ export default function MainButton({link, text, color, img, type}: props) {
                 <div
                 id="main-button-center"
                 className={`main-button-text ${type === 'fill' ? "w-full" : "w-fit"} ${color_selector({id: "", color: color})}`}>
-                    {img && <img src={img} className='h-5'/>}
+                    {left_img && <img src={left_img} className='h-5'/>}
                     {text && <p>{text}</p>}
+                    {right_img && <img src={right_img} className='h-5'/>}
                 </div>
                 {Array(2).fill(null).map((_, i : number) => (
                     <motion.div

@@ -8,7 +8,7 @@ export default function Header() {
                 <img src="/atico-logo.png" className="h-12"/>
                 <div className="flex gap-2 h-full items-center justify-center">
                     <div className="hidden md:flex"><ContactButton img="/email-icon-black.svg" color='slate' text="hello@atico.games"/></div>
-                    <MainButton text="Die in the Dungeon" color='yellow' img="/main-char-face.png" link="www.google.com" type="fit"/>
+                    <MainButton text="Die in the Dungeon" color='yellow' left_img="/main-char-face.png" link="https://store.steampowered.com/app/2026820/Die_in_the_Dungeon/" type="fit"/>
                 </div>
             </div>
         </div>

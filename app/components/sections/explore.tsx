@@ -28,11 +28,11 @@ export default function Explore() {
         setImage(image === 8 ? 0 : image + 1);
         setDirection(-1);
     };
-    const [ rotation, setRotation ] = useState<boolean>(true);
+    const [move, setMove] = useState<boolean>(false);
     useEffect(() => {
-        const change = setInterval(() => setRotation(set => !set), 2000);
+    const change = setInterval(() => setMove(set => !set), 500);
         return () => clearInterval(change);
-    }, [rotation]);
+    }, [move]);
 
     return (
         <div className="min-h-screen w-screen py-20 gap-5 flex flex-col justify-start items-center bg-[var(--slate-600)]">
@@ -41,15 +41,15 @@ export default function Explore() {
                     {potions.map((item, i) => (
                         <motion.img
                         variants={{
-                            right:{
-                                rotate: 20,
+                            default:{
+                                y: 0,
                             },
-                            left:{
-                                rotate: -20,
+                            move:{
+                                y: 8,
                             }
                         }}
-                        animate={rotation ? "right" : "left"}
-                        transition={{duration: 2, ease: [.5,0,0,1]}}
+                        animate={move ? "default" : "move"}
+                        transition={{duration: 0}}
                         src={item}
                         key={i}
                         className={`h-16 ${degrees[i]} ${margin_top[i]}`}/>
@@ -64,7 +64,7 @@ export default function Explore() {
                 <div
                 onClick={handlePrevImg}
                 className='hidden md:flex h-14 w-14 items-center justify-center'>
-                    <MainButton color='yellow' img="/caret-left.svg"/>
+                    <MainButton color='yellow' left_img="/arrow-left.svg"/>
                 </div>
                 <div className='w-[80vw] md:w-[60vw] min-h-[40vh] sm:min-h-[50vh] lg:min-h-[60vh] xl:min-h-[70vh] flex items-center justify-center overflow-hidden'>
                     <motion.img
@@ -81,19 +81,19 @@ export default function Explore() {
                 <div
                 onClick={handleNextImg}
                 className='hidden md:flex h-14 w-14 items-center justify-center'>
-                    <MainButton color='yellow' img="/caret-right.svg"/>
+                    <MainButton color='yellow' left_img="/arrow-right.svg"/>
                 </div>
             </div>
             <div className='md:hidden flex gap-3 items-center justify-center'>
                     <div
                     onClick={handlePrevImg}
                     className='flex h-14 w-14 items-center justify-center'>
-                        <MainButton color='yellow' img="/caret-left.svg"/>
+                        <MainButton color='yellow' left_img="/arrow-left.svg"/>
                     </div>
                     <div
                     onClick={handleNextImg}
                     className='flex h-14 w-14 items-center justify-center'>
-                        <MainButton color='yellow' img="/caret-right.svg"/>
+                        <MainButton color='yellow' left_img="/arrow-right.svg"/>
                 </div>
             </div>
         </div>
