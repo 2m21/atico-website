@@ -1,26 +1,307 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  font-family: 'Jersey 15', sans-serif;
+  font-size: 16px;
+
+  width: 100%;
+  margin: 0;
+  cursor: url('/custom-cursor.svg'), auto;
+
+  --font-10: 'Jersey 10';
+  --font-15: 'Jersey 15';
+
+  --slate-950 : #0B1214;
+  --slate-900 : #161F22;
+  --slate-800 : #2B3A3F;
+  --slate-700 : #41565C;
+  --slate-600 : #58727A;
+  --slate-500 : #6E8E98;
+  --slate-400 : #84AAB5;
+  --slate-300 : #99C4D2;
+  --slate-200 : #B8DBE6;
+  --slate-100 : #DCECF2;
+  --slate-50 : #E7F2F6;
+
+  --yellow-950: #151101;
+  --yellow-900: #231E03;
+  --yellow-800: #40380A;
+  --yellow-700: #5F5314;
+  --yellow-600: #7D6F1D;
+  --yellow-500: #9C8A27;
+  --yellow-400: #BAA530;
+  --yellow-300: #D6BE39;
+  --yellow-200: #EFD441;
+  --yellow-100: #FDE57A;
+  --yellow-50: #FEF1C2;
+
+  --blue-950: #061025;
+  --blue-900: #0D1D3A;
+  --blue-800: #1D3562;
+  --blue-700: #2C4D8B;
+  --blue-600: #3B64B3;
+  --blue-500: #497AD7;
+  --blue-400: #618AE3;
+  --blue-300: #88A3EA;
+  --blue-200: #ADBDF0;
+  --blue-100: #D4DCF7;
+  --blue-50: #EDF0FC;
+
+  --green-950: #011502;
+  --green-900: #022404;
+  --green-800: #07410D;
+  --green-700: #0F5F18;
+  --green-600: #177D22;
+  --green-500: #1F9B2C;
+  --green-400: #26B736;
+  --green-300: #2DD03F;
+  --green-200: #32E345;
+  --green-100: #61FD6D;
+  --green-50: #C9FECB;
+
+  --orange-950: #1E0C01;
+  --orange-900: #301703;
+  --orange-800: #522B08;
+  --orange-700: #743F0F;
+  --orange-600: #955317;
+  --orange-500: #B3651E;
+  --orange-400: #CA7223;
+  --orange-300: #EE872B;
+  --orange-200: #FBAA7B;
+  --orange-100: #FDD3C2;
+  --orange-50: #FEEDE7;
+
+  --h1: 5.61rem;
+  --h2: 4.209rem;
+  --h3: 3.157rem;
+  --h4: 2.369rem;
+  --h5: 1.777rem;
+  --h6: 1.333rem;
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+* {
+  scrollbar-width: none;
+}
+
+a {
+  cursor: url('/custom-cursor.svg'), auto;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  --font-10: 'Jersey 10';
+  --font-15: 'Jersey 15';
+  --drop-shadow-buttons:
+      2px 0px 0px white,
+      -2px -0px 0px white,
+      0px 2px 0px white,
+      0px -2px 0px white;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --slate-950 : #0B1214;
+  --slate-900 : #161F22;
+  --slate-800 : #2B3A3F;
+  --slate-700 : #41565C;
+  --slate-600 : #58727A;
+  --slate-500 : #6E8E98;
+  --slate-400 : #84AAB5;
+  --slate-300 : #99C4D2;
+  --slate-200 : #B8DBE6;
+  --slate-100 : #DCECF2;
+  --slate-50 : #E7F2F6;
+
+  --yellow-950: #151101;
+  --yellow-900: #231E03;
+  --yellow-800: #40380A;
+  --yellow-700: #5F5314;
+  --yellow-600: #7D6F1D;
+  --yellow-500: #9C8A27;
+  --yellow-400: #BAA530;
+  --yellow-300: #D6BE39;
+  --yellow-200: #EFD441;
+  --yellow-100: #FDE57A;
+  --yellow-50: #FEF1C2;
+
+  --blue-950: #061025;
+  --blue-900: #0D1D3A;
+  --blue-800: #1D3562;
+  --blue-700: #2C4D8B;
+  --blue-600: #3B64B3;
+  --blue-500: #497AD7;
+  --blue-400: #618AE3;
+  --blue-300: #88A3EA;
+  --blue-200: #ADBDF0;
+  --blue-100: #D4DCF7;
+  --blue-50: #EDF0FC;
+
+  --green-950: #011502;
+  --green-900: #022404;
+  --green-800: #07410D;
+  --green-700: #0F5F18;
+  --green-600: #177D22;
+  --green-500: #1F9B2C;
+  --green-400: #26B736;
+  --green-300: #2DD03F;
+  --green-200: #32E345;
+  --green-100: #61FD6D;
+  --green-50: #C9FECB;
+
+  --h1: 5.61rem;
+  --h2: 4.209rem;
+  --h3: 3.157rem;
+  --h4: 2.369rem;
+  --h5: 1.777rem;
+  --h6: 1.333rem;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "Jersey 15";
+}
+
+h1 {
+  font-size: var(--h1);
+  line-height: 1.2;
+  text-align: center;
+  margin: 0;
+  color: white;
+  -webkit-text-stroke: 8px var(--slate-800);
+  paint-order: stroke fill;
+  user-select: none;
+}
+
+h2 {
+  font-size: var(--h2);
+  line-height: 1.1;
+  text-align: center;
+  margin: 0;
+  color: white;
+  -webkit-text-stroke: 8px var(--slate-800);
+  paint-order: stroke fill;
+  user-select: none;
+}
+
+h3 {
+  font-size: var(--h3);
+  text-align: center;
+  line-height: 1.1;
+  margin: 0;
+  color: white;
+  -webkit-text-stroke: 8px var(--slate-900);
+  paint-order: stroke fill;
+  user-select: none;
+}
+
+h4 {
+  font-size: var(--h4);
+  text-align: center;
+  line-height: 1.1;
+  margin: 0;
+  color: white;
+  -webkit-text-stroke: 6px var(--slate-900);
+  paint-order: stroke fill;
+  user-select: none;
+}
+
+h5 {
+  font-size: var(--h5);
+  line-height: 1.1;
+  margin: 0;
+  color: white;
+  -webkit-text-stroke: 5px var(--slate-900);
+  paint-order: stroke fill;
+  user-select: none;
+}
+
+h6 {
+  font-size: var(--h6);
+  color: white;
+  -webkit-text-stroke: 4px var(--slate-900);
+  paint-order: stroke fill;
+  user-select: none;
+}
+
+.normal-text {
+  font-size: 1rem;
+  text-align: center;
+  color: white;
+  -webkit-text-stroke: 3px var(--slate-900);
+  paint-order: stroke fill;
+  user-select: none;
+}
+
+.main-button-text {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-15), monospace;
+  font-size: 16px;
+  padding-inline: 10px;
+  padding-block: 10px;
+  color: var(--yellow-50);
+  -webkit-text-stroke: 3px var(--yellow-800);
+  paint-order: stroke fill;
+  text-transform: uppercase;
+  user-select: none;
+}
+
+.badge-text {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-15), monospace;
+  font-size: 16px;
+  padding-inline: 8px;
+  padding-block: 2px;
+  color: white;
+  -webkit-text-stroke: 3px var(--yellow-800);
+  paint-order: stroke fill;
+  text-transform: uppercase;
+  user-select: none;
+}
+
+.big-badge-text {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-15), monospace;
+  padding-inline: 12px;
+  padding-block: 10px;
+  color: white;
+  -webkit-text-stroke: 3px var(--yellow-800);
+  paint-order: stroke fill;
+  text-transform: uppercase;
+  user-select: none;
+}
+
+#relics-bar ul {
+  animation: scroll 40s infinite linear;
+}
+
+#relics-bar-inverse ul {
+  animation: inverseScroll 40s infinite linear;
+}
+
+#auto-scroll-bar ul {
+  animation: scroll 40s infinite linear;
+}
+
+#auto-scroll-bar-inverse ul {
+  animation: inverseScroll 40s infinite linear;
+}
+
+@keyframes scroll {
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+@keyframes inverseScroll {
+  to {
+    transform: translateX(100%);
+  }
 }
