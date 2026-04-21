@@ -9,7 +9,7 @@ export default function EndSection() {
                 <span className="z-10"><MainButton text="Get on Steam" color='yellow' left_img="/steam.svg" link="https://store.steampowered.com/app/2026820/Die_in_the_Dungeon/"/></span>
                 <span className="z-9 h-full w-full bg-black opacity-25 absolute top-0 left-0"></span>
             </div>
-            <video autoPlay muted loop className="absolute h-full w-full object-cover">
+            <video autoPlay muted loop playsInline className="absolute h-full w-full object-cover">
                 <source src="https://sb1vyq0qdx.ufs.sh/f/r6ImCN0Io8R9K9rjnnoCW9JguT0x35vFeZtPUD8yMqz67cBn" type="video/mp4"/>
             </video>
         </div>

@@ -35,11 +35,8 @@ export default function Reviews() {
 
     return(
         <div className="relative flex flex-col gap-2 items-center justify-center bg-[var(--slate-700)]">
-            <span className="absolute w-screen h-[15vh] bg-linear-to-b from-[var(--slate-700)] to-transparent top-0 left-0"></span>
-            <span className="absolute w-screen h-[15vh] bg-linear-to-t from-[var(--slate-700)] to-transparent bottom-0 left-0"></span>
-            <span className="absolute h-full w-[15vh] bg-linear-to-r from-[var(--slate-700)] to-transparent top-0 left-0"></span>
-            <span className="absolute h-full w-[15vh] bg-linear-to-l from-[var(--slate-700)] to-transparent top-0 right-0"></span>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 grid-rows-2 gap-2 px-2 pt-2 w-screen h-[50vh]">
+            <span className="absolute w-screen h-[20vh] bg-linear-to-t from-[var(--slate-700)] to-transparent bottom-0 left-0"></span>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 grid-rows-2 gap-2 px-[5vw] pt-2 w-screen h-[50vh]">
                 <div className="w-full h-full">
                     <ReviewCard color="yellow" review_author={review_data[0].author} review_time={review_data[0].time} review_title={review_data[0].title}/>
                 </div>
@@ -59,7 +56,7 @@ export default function Reviews() {
                     <ReviewCard color="yellow" review_author={review_data[5].author} review_time={review_data[5].time} review_title={review_data[5].title}/>
                 </div>
             </div>
-            <div className="grid grid-cols-1 lg:grid-cols-3 grid-rows-1 gap-2 px-2 w-screen h-[25vh]">
+            <div className="grid grid-cols-1 lg:grid-cols-3 grid-rows-1 gap-2 px-[5vw] w-screen h-[25vh]">
                 <div className="w-full h-full hidden lg:block">
                     <ReviewCard color="yellow" review_author={review_data[6].author} review_time={review_data[6].time} review_title={review_data[6].title}/>
                 </div>
@@ -71,7 +68,7 @@ export default function Reviews() {
                     <ReviewCard color="yellow" review_author={review_data[7].author} review_time={review_data[7].time} review_title={review_data[7].title}/>
                 </div>
             </div>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 grid-rows-2 gap-2 px-2 pb-2 w-screen h-[50vh]">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 grid-rows-2 gap-2 px-[5vw] mb-10 w-screen h-[50vh]">
                                 <div className="w-full h-full">
                     <ReviewCard color="yellow" review_author={review_data[8].author} review_time={review_data[8].time} review_title={review_data[8].title}/>
                 </div>

@@ -22,23 +22,24 @@ export default function CharSelection() {
             gif: "/cinder_gif.gif",
             hp: "20HP",
             dice: ["/dice-attack-4.png", "/dice-attack-5.png", "/dice-defense-4.png", "/dice-heal-3.png", "/dice-improve-4.png", "/dice-improve-4.png", "/dice-improve-4.png"],
-            dice_description: ["D4 Attack", "D5 Attack", "D4 Defense", "D3 Healing", "D4", "D4", "D4",],
+            dice_description: ["D4 Attack", "D5 Attack", "D4 Defense", "D3 Healing", "D4 Boost", "D4 Boost", "D4 Boost",],
         },
         {
             name: "Lisver",
             gif: "/lisver_gif.gif",
             hp: "18HP",
             dice: ["/dice-attack-4-poison.png", "/dice-attack-3.png", "/dice-attack-4.png", "/dice-defense-4.png", "/dice-heal-4.png", "/dice-improve-4.png", "/dice-improve-4.png"],
-            dice_description: ["D4 Attack Poison", "D3 Attack", "D4 Attack", "D3 Defense", "D3 Healing", "D4", "D4",],
+            dice_description: ["D4 Attack Poison", "D3 Attack", "D4 Attack", "D3 Defense", "D3 Healing", "D4 Boost", "D4 Boost",],
         },
         {
             name: "Mango",
             gif: "/mango_gif.gif",
             hp: "26HP",
             dice: ["/dice-attack-5-heavy.png", "/dice-attack-4.png", "/dice-defense-5-heavy.png", "/dice-defense-3.png", "/dice-improve-4.png", "/dice-improve-4.png", "/dice-improve-4.png"],
-            dice_description: ["D5 Attack Heavy", "D4 Attack", "D5 Defense Heavy", "D3 Defense", "D4", "D4", "D4",],
+            dice_description: ["D5 Attack Heavy", "D4 Attack", "D5 Defense Heavy", "D3 Defense", "D4 Boost", "D4 Boost", "D4 Boost",],
         }
     ];
+    const chars_gif = [chars[0].gif, chars[1].gif, chars[2].gif];
     const [direction, setDirection] = useState<1 | -1>(1);
     const handleNextChar = () => {
         setChar(char === 0 ? 2 : char - 1);
@@ -54,6 +55,12 @@ export default function CharSelection() {
         const change = setInterval(() => setMove(set => !set), 1000);
         return () => clearInterval(change);
     }, [move]);
+    useEffect(() => {
+        chars_gif.forEach((src) => {
+            const img = new Image();
+            img.src = src;
+        });
+    }, []);
 
     return (
     <div className='w-screen pb-20 flex flex-col justify-start items-center bg-[var(--slate-700)]'>
@@ -71,7 +78,7 @@ export default function CharSelection() {
             </div>
         </div>
         <div className='grid grid-cols-1 grid-rows-[auto_auto] md:grid-cols-2 md:grid-row-1 gap-5 w-full px-[3vw] md:px-[5vw] lg:px-[12vw] xl:px-[15vw]'>
-            <div className={`relative flex w-full h-auto min-h-[360px] items-center justify-center overflow-hidden bg-[var(--slate-800)] ${border_type("in")}`}>
+            <div className={`relative flex w-full h-auto min-h-[320px] items-center justify-center overflow-hidden bg-[var(--slate-800)] ${border_type("in")}`}>
                 <motion.img
                 src={chars[char].gif}
                 initial={{x: direction > 0 ? 200 : -200, opacity: 0}}
@@ -84,8 +91,8 @@ export default function CharSelection() {
                 />
             </div>
             <div className='grid grid-cols-1 grid-rows-[auto_auto] gap-5'>
-                <div className={`flex flex-col gap-3 justify-start items-start bg-[var(--slate-800)] h-fit w-full ${border_type("in")}`}>
-                    <div className='flex justify-between items-center w-full p-5'>
+                <div className={`flex flex-col gap-2 justify-start items-start bg-[var(--slate-800)] h-fit w-full ${border_type("in")}`}>
+                    <div className='flex justify-between items-center w-full pt-5 pb-3 px-5'>
                         <h4>{chars[char].name}</h4>
                         <Badge color="green" text={chars[char].hp} img="/big-heart-white.svg"/>
                     </div>

@@ -17,7 +17,7 @@ export default function Explore() {
     const degrees :string[] = ["-rotate-16", "-rotate-6", "", "rotate-6", "rotate-16"];
     const margin_top :string[] = ["mt-14", "mt-4", "mt-0", "mt-4", "mt-14"];
 
-    const images :string[] = ["/screenshot-1.jpg", "/screenshot-2.jpg", "/screenshot-3.jpg", "/screenshot-4.jpg", "/screenshot-5.jpg", "/screenshot-6.jpg", "/screenshot-7.jpg", "/screenshot-8.jpg", "/screenshot-9.jpg"]
+    const images :string[] = ["https://sb1vyq0qdx.ufs.sh/f/r6ImCN0Io8R97rrIIQ1EfFrTKb96leHXvuULdPYhQs23VD1m", "https://sb1vyq0qdx.ufs.sh/f/r6ImCN0Io8R98vjaANt60FRdD6hNXS5srcZqmJwlgUVECATe", "https://sb1vyq0qdx.ufs.sh/f/r6ImCN0Io8R9SC7qDgE4UjsaObyZAKxBNHRw6WFrvnXMdcS3", "https://sb1vyq0qdx.ufs.sh/f/r6ImCN0Io8R9MZRTdaosxgPhki7WlvM4En3V1GI6puDj2Jre", "https://sb1vyq0qdx.ufs.sh/f/r6ImCN0Io8R9t6vK4dEznIFQ0KzCUbhDvcTyNrqWVuYfxl4L", "https://sb1vyq0qdx.ufs.sh/f/r6ImCN0Io8R9dRIZOpKnaWh4r0Tcg1vXjkxHUGtf3sOSCml6", "https://sb1vyq0qdx.ufs.sh/f/r6ImCN0Io8R9ChEWnnP7L0tNGVP2yeHfaEuWYAsvnBmcFSKJ", "https://sb1vyq0qdx.ufs.sh/f/r6ImCN0Io8R9d2zEyKnaWh4r0Tcg1vXjkxHUGtf3sOSCml6I", "https://sb1vyq0qdx.ufs.sh/f/r6ImCN0Io8R9rP7GOq0Io8R9NlU5eDsSyTOgx1LpWriKb7kY"]
     const [image, setImage] = useState<number>(0);
     const [direction, setDirection] = useState<1 | -1>(1);
     const handleNextImg = () => {
@@ -33,10 +33,19 @@ export default function Explore() {
     const change = setInterval(() => setMove(set => !set), 500);
         return () => clearInterval(change);
     }, [move]);
+    useEffect(() => {
+        images.forEach((src) => {
+            const img = new Image();
+            img.src = src;
+        });
+    }, []);
 
     return (
-        <div className="min-h-screen w-screen py-20 gap-5 flex flex-col justify-start items-center bg-[var(--slate-600)]">
-            <div className='flex flex-col gap-6 justify-start items-center pb-5'>
+        <div className="min-h-screen w-screen pb-20 flex flex-col justify-start items-center bg-[var(--slate-600)]">
+            <div className="h-15 w-screen mb-5">
+                <img src="transition-7.svg" className="object-cover h-full w-full"/>
+            </div>
+            <div className='flex flex-col gap-6 justify-start items-center pb-10'>
                 <div className='flex gap-3 items-center justify-center'>
                     {potions.map((item, i) => (
                         <motion.img
@@ -60,7 +69,7 @@ export default function Explore() {
                     <p className="normal-text w-[60vw] lg:w-[40vw]">Improve the quality of your dice, combine them and acquire powerful relics to defeat the monsters that dwell in the dungeon!</p>
                 </div>
             </div>
-            <div className="flex items-center justify-center gap-6 h-fit w-screen">
+            <div className="flex items-center justify-center gap-6 h-fit w-screen pb-5">
                 <div
                 onClick={handlePrevImg}
                 className='hidden md:flex h-14 w-14 items-center justify-center'>
