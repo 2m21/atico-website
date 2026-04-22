@@ -6,7 +6,7 @@
 
   width: 100%;
   margin: 0;
-  cursor: url('/custom-cursor.svg'), auto;
+  cursor: url('/cursor-default.png') 0 0, auto;
 
   --font-10: 'Jersey 10';
   --font-15: 'Jersey 15';
@@ -78,6 +78,9 @@
   --h5: 1.777rem;
   --h6: 1.333rem;
 }
+:root:active {
+  cursor: url('/cursor-click.png') 0 0, pointer;
+}
 
 ::-webkit-scrollbar {
   display: none;
@@ -88,7 +91,10 @@
 }
 
 a {
-  cursor: url('/custom-cursor.svg'), auto;
+  cursor: url('/cursor-default.png') 0 0, auto;
+}
+a:active {
+  cursor: url('/cursor-click.png') 0 0, pointer;
 }
 
 @theme inline {

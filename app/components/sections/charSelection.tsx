@@ -23,6 +23,7 @@ export default function CharSelection() {
             hp: "20HP",
             dice: ["/dice-attack-4.png", "/dice-attack-5.png", "/dice-defense-4.png", "/dice-heal-3.png", "/dice-improve-4.png", "/dice-improve-4.png", "/dice-improve-4.png"],
             dice_description: ["D4 Attack", "D5 Attack", "D4 Defense", "D3 Healing", "D4 Boost", "D4 Boost", "D4 Boost",],
+            sound: "/sfx_player_cinder_chirp.wav",
         },
         {
             name: "Lisver",
@@ -30,6 +31,7 @@ export default function CharSelection() {
             hp: "18HP",
             dice: ["/dice-attack-4-poison.png", "/dice-attack-3.png", "/dice-attack-4.png", "/dice-defense-4.png", "/dice-heal-4.png", "/dice-improve-4.png", "/dice-improve-4.png"],
             dice_description: ["D4 Attack Poison", "D3 Attack", "D4 Attack", "D3 Defense", "D3 Healing", "D4 Boost", "D4 Boost",],
+            sound: "/sfx_player_lisver_chirp.wav",
         },
         {
             name: "Mango",
@@ -37,6 +39,7 @@ export default function CharSelection() {
             hp: "26HP",
             dice: ["/dice-attack-5-heavy.png", "/dice-attack-4.png", "/dice-defense-5-heavy.png", "/dice-defense-3.png", "/dice-improve-4.png", "/dice-improve-4.png", "/dice-improve-4.png"],
             dice_description: ["D5 Attack Heavy", "D4 Attack", "D5 Defense Heavy", "D3 Defense", "D4 Boost", "D4 Boost", "D4 Boost",],
+            sound: "/sfx_player_mango_chirp.wav",
         }
     ];
     const chars_gif = [chars[0].gif, chars[1].gif, chars[2].gif];
@@ -48,6 +51,10 @@ export default function CharSelection() {
     const handlePrevChar = () => {
         setChar(char === 2 ? 0 : char + 1);
         setDirection(1);
+    };
+    const handleClick = (char:number) => {
+        const audio = new Audio(chars[char].sound);
+        audio.play();
     };
     const [diceHovered, setDiceHovered] = useState<number | null>(null)
     const [ move, setMove ] = useState<boolean>(true);
@@ -86,6 +93,7 @@ export default function CharSelection() {
                 exit={{x: direction > 0 ? -200 : 200, opacity: 0}}
                 custom={direction}
                 key={chars[char].name}
+                onClick={() => handleClick(char)}
                 className='w-full h-full object-cover absolute top-0 left-0'
                 transition={{duration: 0.12, ease: [.15,.18,.13,1]}}
                 />
