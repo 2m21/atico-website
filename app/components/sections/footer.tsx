@@ -35,7 +35,7 @@ export default function Footer() {
                 <a href="https://marcos-moreno.dev/" target="_blank">
                     <p className="normal-text">Website made by Marcos with 💚</p>
                 </a>
-                <p className="normal-text">This site uses only strictly necessary cookies 💚</p>
+                <p className="normal-text">This site uses only strictly necessary cookies</p>
             </div>
         </div>
     )
