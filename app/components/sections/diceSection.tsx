@@ -12,7 +12,7 @@ export default function DiceSection() {
             <div className='flex flex-col gap-6 justify-start items-center'>
                 <img src="/dice-roll-shapes.gif" className="h-12"/>
                 <div className="flex flex-col gap-2 justify-start items-center">
-                    <h4 className='w-[60vw] lg:w-[40vw]'><span className='text-[var(--yellow-100)]'>CRAFT YOUR DECK</span> FROM AN EVER-GROWING COLLECTION OF DICE</h4>
+                    <h4 className='w-[60vw] lg:w-[40vw] text-center'><span className='text-[var(--yellow-100)]'>CRAFT YOUR DECK</span> FROM AN EVER-GROWING COLLECTION OF DICE</h4>
                     <p className="normal-text w-[60vw] lg:w-[40vw]">Every dice has its purpose, combine and upgrade them to push your powers to the max!</p>
                 </div>
             </div>

@@ -25,7 +25,7 @@ export default function RelicsSection() {
             </div>
             <div className='flex flex-col gap-6 justify-start items-center'>
                 <div className="flex flex-col gap-2 justify-start items-center">
-                    <h4 className='w-[60vw] lg:w-[40vw] xl:w-[35vw]'><span className='text-[var(--yellow-100)]'>DISCOVER POWERFUL SYNERGIES</span> BY CHOOSING FROM A MYRIAD OF +100 DIFFERENT RELICS.</h4>
+                    <h4 className='w-[60vw] lg:w-[40vw] xl:w-[35vw]  text-center'><span className='text-[var(--yellow-100)]'>DISCOVER POWERFUL SYNERGIES</span> BY CHOOSING FROM A MYRIAD OF +100 DIFFERENT RELICS.</h4>
                     <p className="normal-text w-[60vw] lg:w-[40vw] xl:w-[35vw]">Stack their powers and use them to boost your dice and board slots, multiplying the power of your combinations and becoming unstoppable. </p>
                 </div>
             </div>

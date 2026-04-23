@@ -1,9 +1,42 @@
+import MainButton from "../buttons/mainButton";
+
+const border_type = (type: "out" | "in") => {
+    if(type === "in") {
+        return "border-3 border-b-[var(--slate-500)] border-r-[var(--slate-500)] border-t-[var(--slate-900)] border-l-[var(--slate-900)]"
+    } else if (type === "out") {
+        return "border-3 border-b-[var(--slate-900)] border-r-[var(--slate-900)] border-t-[var(--slate-500)] border-l-[var(--slate-500)]"
+    }
+};
+
 export default function Footer() {
     return(
-        <div className="bg-[var(--slate-900)] w-screen h-[15vh] z-1000 flex items-center justify-between gap-10 px-10">
-            <h6 className="w-[20vw]">© 2026 Atico</h6>
-            <img src="/atico-logo.png" className="h-16"/>
-            <p className="normal-text w-[20vw]">This site uses only strictly necessary cookies.</p>
+        <div className="bg-[var(--slate-800)] w-screen z-1000 grid grid-cols-1 grid-rows-[auto_auto_auto] gap-5 p-10">
+            <div className="grid grid-cols-1 md:grid-cols-2 grid-rows-[auto_auto] md:grid-rows-1 gap-5">
+                <div className={`flex justify-between items-end p-5 w-full bg-[var(--slate-900)] ${border_type("in")}`}>
+                    <img src="/atico-logo.png" className="w-20"/>
+                    <h5>© 2026 Atico</h5>
+                </div>
+                <div className={`grid grid-cols-1 grid-rows-[auto_auto] p-5 gap-5 w-full bg-[var(--slate-900)] ${border_type("in")}`}>
+                    <div className="grid grid-cols-1 md:grid-cols-2 grid-rows-2 md:grid-rows-1 gap-5">
+                        <MainButton color="slate" text="DIE IN THE DUNGEON: THE BOARD GAME" type="fill" link="https://www.kickstarter.com/projects/roomizgames/die-in-the-dungeon-the-board-game"/>
+                        <MainButton color="slate" text="CONTACT US: ATICO@GAMES.COM" type="fill"/>
+                    </div>
+                    <MainButton color="yellow" left_img="/steam.svg" text="DIE IN THE DUNGEON" type="fill" link="https://store.steampowered.com/app/2026820/Die_in_the_Dungeon/"/>
+                </div>
+            </div>
+            <div className={`flex justify-center items-center flex-wrap p-5 gap-5 w-full bg-[var(--slate-900)] ${border_type("in")}`}>
+                <MainButton color="slate" text="DISCORD" left_img="/discord.svg" type="fill" link="https://discord.com/invite/die-in-the-dungeon-829107672912494613"/>
+                <MainButton color="slate" text="BLUESKY" left_img="/bluesky.svg" type="fill" link="https://bsky.app/profile/dieinthedungeon.bsky.social"/>
+                <MainButton color="slate" text="X (FORMERLY TWITTER)" left_img="/x.svg" type="fill" link="https://x.com/dieinthedungeon"/>
+                <MainButton color="slate" text="INSTAGRAM" left_img="/instagram.svg" type="fill" link="https://www.instagram.com/dieinthedungeon/"/>
+                <MainButton color="slate" text="YOUTUBE" left_img="/youtube.svg" type="fill" link="https://www.youtube.com/@dieinthedungeon"/>
+            </div>
+            <div className={`flex flex-col md:flex-row justify-center md:justify-between items-center p-5 gap-2 w-full bg-[var(--slate-900)] ${border_type("in")}`}>
+                <a href="https://marcos-moreno.dev/" target="_blank">
+                    <p className="normal-text">Website made by Marcos with 💚</p>
+                </a>
+                <p className="normal-text">This site uses only strictly necessary cookies 💚</p>
+            </div>
         </div>
     )
 }

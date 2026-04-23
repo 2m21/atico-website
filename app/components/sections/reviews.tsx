@@ -35,7 +35,7 @@ export default function Reviews() {
 
     return(
         <div className="relative flex flex-col gap-2 items-center justify-center bg-[var(--slate-700)]">
-            <span className="absolute w-screen h-[20vh] bg-linear-to-t from-[var(--slate-700)] to-transparent bottom-0 left-0"></span>
+            <span className="absolute w-screen h-[20vh] bg-linear-to-t from-[var(--slate-200)] to-transparent bottom-0 left-0"></span>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 grid-rows-2 gap-2 px-[5vw] pt-2 w-screen h-[50vh]">
                 <div className="w-full h-full">
                     <ReviewCard color="yellow" review_author={review_data[0].author} review_time={review_data[0].time} review_title={review_data[0].title}/>
