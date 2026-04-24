@@ -65,8 +65,8 @@ export default function Explore() {
                     ))}
                 </div>
                 <div className="flex flex-col gap-2 justify-start items-center">
-                    <h4 className='w-[60vw] lg:w-[40vw] text-center'><span className='text-[var(--yellow-100)]'>EXPLORE THE DUNGEON</span> AND ITS UNWELCOMING INHABITANTS</h4>
-                    <p className="normal-text w-[60vw] lg:w-[40vw]">Improve the quality of your dice, combine them and acquire powerful relics to defeat the monsters that dwell in the dungeon!</p>
+                    <h2 className='w-[60vw] lg:w-[40vw] text-center'><span className='text-[var(--yellow-100)]'>EXPLORE THE DUNGEON</span> AND ITS UNWELCOMING INHABITANTS</h2>
+                    <p className="normal-text text-center w-[60vw] lg:w-[40vw]">Improve the quality of your dice, combine them and acquire powerful relics to defeat the monsters that dwell in the dungeon!</p>
                 </div>
             </div>
             <div className="flex items-center justify-center gap-6 h-fit w-screen pb-5">

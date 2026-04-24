@@ -75,7 +75,7 @@ export default function CharSelection() {
             <img src="transition-6.svg" className="object-cover h-full w-full"/>
         </div>
         <div className='flex flex-col gap-4 justify-start items-center mb-8'>
-            <h4 className='w-[80vw] md:w-[60vw] lg:w-[40vw] text-center'>CHOOSE YOUR <span className='text-[var(--yellow-100)]'>HEROE</span> AND START THE ADVENTURE!</h4>
+            <h3 className='w-[80vw] md:w-[60vw] lg:w-[40vw] text-center'>CHOOSE YOUR <span className='text-[var(--yellow-100)]'>HEROE</span> AND START THE ADVENTURE!</h3>
             <div className='flex gap-5 items-center justify-center'>
                 {Array(8).fill(null).map((_, i : number) => (
                     <div key={i}>
@@ -101,7 +101,7 @@ export default function CharSelection() {
             <div className='grid grid-cols-1 grid-rows-[auto_auto] gap-2 sm:gap-5'>
                 <div className={`flex flex-col gap-2 justify-start items-start bg-[var(--slate-800)] h-fit w-full ${border_type("in")}`}>
                     <div className='flex justify-between items-center w-full pt-2 pb-1 sm:pt-5 sm:pb-3 px-5'>
-                        <h4>{chars[char].name}</h4>
+                        <h3>{chars[char].name}</h3>
                         <Badge color="green" text={chars[char].hp} img="/big-heart-white.svg"/>
                     </div>
                     <div className='flex flex-col gap-0 items-start justify-start w-full py-2 sm:py-3 px-5 bg-[var(--slate-700)]'>

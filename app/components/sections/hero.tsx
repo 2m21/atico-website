@@ -17,8 +17,8 @@ export default function Hero() {
     return(
         <div className="relative w-screen h-[90vh] sm:h-[115vh] flex flex-col items-center justify-center px-[10vw] py-[10vh] gap-3">
             <div className="flex flex-col items-center justify-center z-10 relative -top-15">
-                <motion.h1 drag dragMomentum={false} whileDrag={{scale: 1.2}} transition={{duration: 0.16, ease: [.15,.18,.13,1]}}>Atico</motion.h1>
-                <motion.p drag dragMomentum={false} whileDrag={{scale: 1.2}} transition={{duration: 0.16, ease: [.15,.18,.13,1]}} className='normal-text'>VIDEO-GAME STUDIO BASED IN MADRID, SPAIN</motion.p>
+                <h1>Atico</h1>
+                <p className='normal-text text-center'>VIDEO-GAME STUDIO BASED IN MADRID, SPAIN</p>
             </div>
             <div ref={container} className="h-full w-screen absolute top-0 left-0 overflow-hidden">
                 <motion.img className="absolute object-cover bottom-0 left-0 z-3" src="/hero-background-layer-1.png"/>

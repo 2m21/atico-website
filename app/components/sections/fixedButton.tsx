@@ -100,7 +100,7 @@ export default function FixedButton({link, title, subtitle} : props) {
     };
     
     return(
-        <div className="z-999 fixed bottom-0 left-0 w-fit h-[14vh] items-start justify-start p-4">
+        <div className="z-999 fixed bottom-0 left-0 w-fit h-fit items-start justify-start p-4">
             {!isClicked && 
                 <motion.div
                 onMouseEnter={handleMouseEnter}
@@ -134,7 +134,7 @@ export default function FixedButton({link, title, subtitle} : props) {
                                 className={`${i === 1 ? "flex-1" : null} ${i === 0 ? color_selector("top-mid-corner-left") : null } ${i === 1 ? color_selector("top-mid-line") : null } ${i === 2 ? color_selector("top-mid-corner-right") : null }`}></motion.div>
                             ))}
                         </motion.div>
-                        <div className="flex w-fit items-stretch">
+                        <div className="flex w-fit items-stretch bg-[var(--slate-200)]">
                             {Array(2).fill(null).map((_, i : number) => (
                                 <motion.div
                                 key={i}
@@ -144,8 +144,7 @@ export default function FixedButton({link, title, subtitle} : props) {
                                 className={`${i === 0 ? color_selector("center-far-left") : null } ${i === 1 ? color_selector("center-left") : null }`}>
                                 </motion.div>
                             ))}
-                            <a href={link} target="_blank">
-                            <div
+                            <a href={link} target="_blank"><div
                             id="main-button-center"
                             className={`flex px-4 py-1.5 gap-4 items-center justify-center ${color_selector("")}`}
                             onClick={() => setIsClicked(true)}
@@ -160,17 +159,15 @@ export default function FixedButton({link, title, subtitle} : props) {
                                     }
                                 }}
                                 animate={move ? "default" : "move"}
-                                transition={{duration: 0}}
-                                >
+                                transition={{duration: 0}}>
                                     <Badge color="yellow" text="NEW!" img="/diamond.png"/> 
                                 </motion.div>
                                 <div className='flex flex-col gap-0 items-start justify-center'>
                                     <p className='text-[var(--slate-600)]'>{title}</p>
                                     <p className='normal-text'>{subtitle}</p>
                                 </div>
-                            </div>
-                            </a>
-                            <div className="pr-4 items-center justify-center flex bg-[var(--slate-200)]">
+                            </div></a>
+                            <div className="pr-4 items-center justify-center flex">
                                 <div onClick={() => setIsClicked(true)}>
                                     <img className='h-5' src="/xmark.svg"/>
                                 </div>
