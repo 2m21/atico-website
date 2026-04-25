@@ -41,7 +41,7 @@ export default function Explore() {
     }, []);
 
     return (
-        <div className="min-h-screen w-screen pb-20 flex flex-col justify-start items-center bg-[var(--slate-600)]">
+        <div className="w-screen pb-20 flex flex-col justify-start items-center bg-[var(--slate-600)]">
             <div className="h-15 w-screen mb-5">
                 <img src="transition-7.svg" className="object-cover h-full w-full"/>
             </div>
@@ -64,9 +64,9 @@ export default function Explore() {
                         className={`h-16 ${degrees[i]} ${margin_top[i]}`}/>
                     ))}
                 </div>
-                <div className="flex flex-col gap-2 justify-start items-center">
-                    <h2 className='w-[60vw] lg:w-[40vw] text-center'><span className='text-[var(--yellow-100)]'>EXPLORE THE DUNGEON</span> AND ITS UNWELCOMING INHABITANTS</h2>
-                    <p className="normal-text text-center w-[60vw] lg:w-[40vw]">Improve the quality of your dice, combine them and acquire powerful relics to defeat the monsters that dwell in the dungeon!</p>
+                <div className="flex flex-col gap-2 justify-start items-center w-[90vw] md:w-[60vw] xl:w-[45vw] 2xl:w-[35vw]">
+                    <h2 className='text-center text-h4'><span className='text-[var(--yellow-100)]'>EXPLORE THE DUNGEON</span> AND ITS UNWELCOMING INHABITANTS</h2>
+                    <p className="normal-text text-center text-base xl:text-xl">Improve the quality of your dice, combine them and acquire powerful relics to defeat the monsters that dwell in the dungeon!</p>
                 </div>
             </div>
             <div className="flex items-center justify-center gap-6 h-fit w-screen pb-5">
@@ -75,7 +75,7 @@ export default function Explore() {
                 className='hidden md:flex h-14 w-14 items-center justify-center'>
                     <MainButton color='yellow' left_img="/arrow-left.svg"/>
                 </div>
-                <div className='w-[80vw] md:w-[60vw] min-h-[40vh] sm:min-h-[50vh] lg:min-h-[60vh] xl:min-h-[70vh] flex items-center justify-center overflow-hidden'>
+                <div className='w-[80vw] md:w-[60vw] min-h-[35vh] sm:min-h-[50vh] lg:min-h-[60vh] xl:min-h-[70vh] flex items-center justify-center overflow-hidden'>
                     <motion.img
                     src={images[image]}
                     className={`h-full w-full object-cover ${border_type("in")}`}

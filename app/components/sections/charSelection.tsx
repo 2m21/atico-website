@@ -22,7 +22,7 @@ export default function CharSelection() {
             gif: "/cinder_gif.gif",
             hp: "20HP",
             dice: ["/dice-attack-4.png", "/dice-attack-5.png", "/dice-defense-4.png", "/dice-heal-3.png", "/dice-improve-4.png", "/dice-improve-4.png", "/dice-improve-4.png"],
-            dice_description: ["D4 Attack", "D5 Attack", "D4 Defense", "D3 Healing", "D4 Boost", "D4 Boost", "D4 Boost",],
+            dice_description: ["Attack D6", "Splash Attack D8", "Block D6", "Heal D4", "Boost D6", "Boost D6", "Boost D6",],
             sound: "/sfx_player_cinder_chirp.wav",
         },
         {
@@ -30,7 +30,7 @@ export default function CharSelection() {
             gif: "/lisver_gif.gif",
             hp: "18HP",
             dice: ["/dice-attack-4-poison.png", "/dice-attack-3.png", "/dice-attack-4.png", "/dice-defense-4.png", "/dice-heal-4.png", "/dice-improve-4.png", "/dice-improve-4.png"],
-            dice_description: ["D4 Attack Poison", "D3 Attack", "D4 Attack", "D3 Defense", "D3 Healing", "D4 Boost", "D4 Boost",],
+            dice_description: ["Toxic Attack D6", "Attack D4", "Attack D6", "Block D6", "Heal D6", "Boost D6", "Boost D6",],
             sound: "/sfx_player_lisver_chirp.wav",
         },
         {
@@ -38,18 +38,26 @@ export default function CharSelection() {
             gif: "/mango_gif.gif",
             hp: "26HP",
             dice: ["/dice-attack-5-heavy.png", "/dice-attack-4.png", "/dice-defense-5-heavy.png", "/dice-defense-3.png", "/dice-improve-4.png", "/dice-improve-4.png", "/dice-improve-4.png"],
-            dice_description: ["D5 Attack Heavy", "D4 Attack", "D5 Defense Heavy", "D3 Defense", "D4 Boost", "D4 Boost", "D4 Boost",],
+            dice_description: ["Heavy Attack D8", "Attack D6", "Block D8", "Block D4", "Boost D6", "Boost D6", "Boost D6",],
             sound: "/sfx_player_mango_chirp.wav",
+        },
+        {
+            name: "Nera",
+            gif: "/nera_gif.gif",
+            hp: "13HP",
+            dice: ["/dice-attack-4.png", "/dice-defense-5-grow.png", "/dice-defense-4.png", "/dice-heal-4.png", "/dice-improve-4.png", "/dice-improve-4.png", "/dice-improve-4.png"],
+            dice_description: ["Attack D6", "Grow Block D8", "Block D6", "Heal D6", "Boost D6", "Boost D6", "Boost D6",],
+            sound: "/sfx_player_nera_chirp.wav",
         }
     ];
-    const chars_gif = [chars[0].gif, chars[1].gif, chars[2].gif];
+    const chars_gif = [chars[0].gif, chars[1].gif, chars[2].gif, chars[3].gif];
     const [direction, setDirection] = useState<1 | -1>(1);
     const handleNextChar = () => {
-        setChar(char === 0 ? 2 : char - 1);
+        setChar(char === 0 ? 3 : char - 1);
         setDirection(-1);
     };
     const handlePrevChar = () => {
-        setChar(char === 2 ? 0 : char + 1);
+        setChar(char === 3 ? 0 : char + 1);
         setDirection(1);
     };
     const handleClick = (char:number) => {
@@ -75,7 +83,7 @@ export default function CharSelection() {
             <img src="transition-6.svg" className="object-cover h-full w-full"/>
         </div>
         <div className='flex flex-col gap-4 justify-start items-center mb-8'>
-            <h3 className='w-[80vw] md:w-[60vw] lg:w-[40vw] text-center'>CHOOSE YOUR <span className='text-[var(--yellow-100)]'>HEROE</span> AND START THE ADVENTURE!</h3>
+            <h3 className='w-[80vw] md:w-[60vw] lg:w-[40vw] text-center text-h4'>CHOOSE YOUR <span className='text-[var(--yellow-100)]'>FROG</span> AND START THE ADVENTURE!</h3>
             <div className='flex gap-5 items-center justify-center'>
                 {Array(8).fill(null).map((_, i : number) => (
                     <div key={i}>
@@ -101,11 +109,11 @@ export default function CharSelection() {
             <div className='grid grid-cols-1 grid-rows-[auto_auto] gap-2 sm:gap-5'>
                 <div className={`flex flex-col gap-2 justify-start items-start bg-[var(--slate-800)] h-fit w-full ${border_type("in")}`}>
                     <div className='flex justify-between items-center w-full pt-2 pb-1 sm:pt-5 sm:pb-3 px-5'>
-                        <h3>{chars[char].name}</h3>
+                        <h3 className='text-h5 2xl:text-h4'>{chars[char].name}</h3>
                         <Badge color="green" text={chars[char].hp} img="/big-heart-white.svg"/>
                     </div>
                     <div className='flex flex-col gap-0 items-start justify-start w-full py-2 sm:py-3 px-5 bg-[var(--slate-700)]'>
-                        <p className='text-[var(--slate-50)] text-lg'>Starting dice:</p>
+                        <p className='text-[var(--slate-50)] text-base xl:text-xl'>Starting dice:</p>
                         <div className='flex items-end justify-between w-full'>
                             {chars[char].dice.map((img, i: number) => (
                                 <div

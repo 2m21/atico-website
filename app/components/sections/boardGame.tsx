@@ -36,16 +36,16 @@ export default function BoardGame() {
                     className='mb-3'>
                         <Badge color="yellow" text="NEW!" img="/diamond.png"/> 
                     </motion.div>
-                    <h3 className='text-center'>DIE IN THE DUNGEON: <span className="text-[var(--slate-300)]">THE BOARD GAME</span> LAUNCHES SOON!</h3>
-                    <p className="normal-text text-center">A cooperative dungeon crawler of endless dice builds and spatial combat.</p>
+                    <h3 className='text-center text-h4'>DIE IN THE DUNGEON: <span className="text-[var(--slate-300)]">THE BOARD GAME</span> LAUNCHES ON MAY 19!</h3>
+                    <p className="normal-text text-center text-base xl:text-xl">A cooperative dungeon crawler of endless dice builds and spatial combat.</p>
                 </div>
             <div className="flex flex-col gap-5 items-center justify-center">
                 <div className={`${border_type("in")}`}>
                     <img src="https://sb1vyq0qdx.ufs.sh/f/r6ImCN0Io8R9KDAE2doCW9JguT0x35vFeZtPUD8yMqz67cBn" className="w-auto object-contain"/>
                 </div>
                 <div className='flex flex-col gap-2 items-center justify-center'>
-                    <MainButton color='yellow' text="Watch on Kickstarter" type="fit" link="https://www.kickstarter.com/projects/roomizgames/die-in-the-dungeon-the-board-game"/>
-                    <p className='flex px-3 py-1 text-center w-fit bg-[var(--slate-300)] rounded-md mt-2'>Launching Q2 2026</p>
+                    <MainButton color='yellow' text="Follow on Kickstarter" type="fit" link="https://www.kickstarter.com/projects/roomizgames/die-in-the-dungeon-the-board-game"/>
+                    <p className='flex px-3 py-1 text-center w-fit bg-[var(--slate-300)] rounded-md mt-2'>Launching May 19 2026</p>
                 </div>
             </div>
         </div>

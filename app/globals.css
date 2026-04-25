@@ -154,12 +154,13 @@ a:active {
   --green-100: #61FD6D;
   --green-50: #C9FECB;
 
-  --h1: 5.61rem;
-  --h2: 4.209rem;
-  --h3: 3.157rem;
-  --h4: 2.369rem;
-  --h5: 1.777rem;
-  --h6: 1.333rem;
+  --text-h1: 5.61rem;
+  --text-h2: 4.209rem;
+  --text-h3: 3.157rem;
+  --text-h4: 2.369rem;
+  --text-h5: 1.777rem;
+  --text-h6: 1.333rem;
+  --text-big: 1.2rem;
 }
 
 body {
@@ -167,7 +168,6 @@ body {
 }
 
 h1 {
-  font-size: var(--h1);
   line-height: 1.2;
   text-align: center;
   margin: 0;
@@ -178,7 +178,6 @@ h1 {
 }
 
 h2 {
-  font-size: var(--h4);
   line-height: 1.1;
   text-align: center;
   margin: 0;
@@ -189,7 +188,6 @@ h2 {
 }
 
 h3 {
-  font-size: var(--h4);
   line-height: 1.1;
   margin: 0;
   color: white;
@@ -199,7 +197,6 @@ h3 {
 }
 
 h4 {
-  font-size: var(--h5);
   line-height: 1.1;
   margin: 0;
   color: white;
@@ -209,7 +206,6 @@ h4 {
 }
 
 h5 {
-  font-size: var(--h5);
   line-height: 1.1;
   margin: 0;
   color: white;
@@ -219,7 +215,6 @@ h5 {
 }
 
 h6 {
-  font-size: var(--h6);
   color: white;
   -webkit-text-stroke: 4px var(--slate-900);
   paint-order: stroke fill;
@@ -227,7 +222,6 @@ h6 {
 }
 
 .normal-text {
-  font-size: 1rem;
   color: white;
   -webkit-text-stroke: 3px var(--slate-900);
   paint-order: stroke fill;
@@ -282,19 +276,19 @@ h6 {
 }
 
 #relics-bar ul {
-  animation: scroll 40s infinite linear;
+  animation: scroll 50s infinite linear;
 }
 
 #relics-bar-inverse ul {
-  animation: inverseScroll 40s infinite linear;
+  animation: inverseScroll 50s infinite linear;
 }
 
 #auto-scroll-bar ul {
-  animation: scroll 40s infinite linear;
+  animation: scroll 50s infinite linear;
 }
 
 #auto-scroll-bar-inverse ul {
-  animation: inverseScroll 40s infinite linear;
+  animation: inverseScroll 50s infinite linear;
 }
 
 @keyframes scroll {

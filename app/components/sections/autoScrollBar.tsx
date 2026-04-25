@@ -20,13 +20,13 @@ export default function AutoScrollBar() {
             <div id="auto-scroll-bar" className="flex items-center w-screen">
                 <ul className="flex items-center w-fit">
                     {Array(10).fill(null).map((_, i : number) => (
-                        <li className={`flex whitespace-nowrap pr-12 ${select_text_color(text.indexOf(select_text(i)))}`} key={i}>{select_text(i)}</li>                        
+                        <li className={`flex whitespace-nowrap pr-12 text-base 2xl:text-lg ${select_text_color(text.indexOf(select_text(i)))}`} key={i}>{select_text(i)}</li>                        
                     ))}
                 </ul>
                 <ul className="flex items-center w-fit" aria-hidden>
                     {Array(10).fill(null).map((_, i : number) => (
                         <li className="flex items-center w-fit" key={i}>
-                            <p className={`flex whitespace-nowrap pr-12 ${select_text_color(text.indexOf(select_text(i)))}`}>{select_text(i)}</p>
+                            <p className={`flex whitespace-nowrap pr-12 text-base 2xl:text-lg ${select_text_color(text.indexOf(select_text(i)))}`}>{select_text(i)}</p>
                         </li>
                     ))}
                 </ul>

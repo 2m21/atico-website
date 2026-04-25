@@ -8,12 +8,12 @@ const border_type = (type: "out" | "in") => {
 
 export default function DiceSection() {
     return(
-        <div className="min-h-screen w-screen py-20 gap-10 flex flex-col justify-start items-center bg-[var(--slate-600)]">
+        <div className="w-screen py-20 gap-10 flex flex-col justify-start items-center bg-[var(--slate-600)]">
             <div className='flex flex-col gap-6 justify-start items-center'>
                 <img src="/dice-roll-shapes.gif" className="h-12"/>
-                <div className="flex flex-col gap-2 justify-start items-center">
-                    <h2 className='w-[60vw] lg:w-[40vw] text-center'><span className='text-[var(--yellow-100)]'>CRAFT YOUR DECK</span> FROM AN EVER-GROWING COLLECTION OF DICE</h2>
-                    <p className="normal-text text-center w-[60vw] lg:w-[40vw]">Every dice has its purpose, combine and upgrade them to push your powers to the max!</p>
+                <div className="flex flex-col gap-2 justify-start items-center w-[90vw] md:w-[60vw] xl:w-[45vw] 2xl:w-[35vw]">
+                    <h2 className='text-center text-h4'><span className='text-[var(--yellow-100)]'>CRAFT YOUR DECK</span> FROM AN EVER-GROWING COLLECTION OF DICE</h2>
+                    <p className="normal-text text-center text-base xl:text-xl">Every dice has its purpose, combine and upgrade them to push your powers to the max!</p>
                 </div>
             </div>
             <div className="flex items-center justify-center gap-6 w-screen">
