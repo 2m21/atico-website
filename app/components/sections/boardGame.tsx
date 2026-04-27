@@ -21,7 +21,7 @@ export default function BoardGame() {
     
     return (
         <div className="w-screen pt-[10vh] pb-[4vh] sm:pb-[10vh] px-[5vw] sm:px-[14vw] md:px-[18vw] lg:px-[22vw] bg-[var(--slate-200)]">
-            <div className='flex flex-col gap-3 mb-5 items-center justify-center'>
+            <div className='flex flex-col gap-4 mb-5 items-center justify-center'>
                 <motion.div
                     variants={{
                         default:{
@@ -37,7 +37,7 @@ export default function BoardGame() {
                         <Badge color="yellow" text="NEW!" img="/diamond.png"/> 
                     </motion.div>
                     <h3 className='text-center text-h4'>DIE IN THE DUNGEON: <span className="text-[var(--slate-300)]">THE BOARD GAME</span> LAUNCHES ON MAY 19!</h3>
-                    <p className="normal-text text-center text-base xl:text-xl">A cooperative dungeon crawler of endless dice builds and spatial combat.</p>
+                    <p className="normal-text text-center text-[18px] 2xl:text-[22px]">A cooperative dungeon crawler of endless dice builds and spatial combat.</p>
                 </div>
             <div className="flex flex-col gap-5 items-center justify-center">
                 <div className={`${border_type("in")}`}>

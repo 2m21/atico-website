@@ -10,15 +10,15 @@ export default function DiceSection() {
     return(
         <div className="w-screen py-20 gap-10 flex flex-col justify-start items-center bg-[var(--slate-600)]">
             <div className='flex flex-col gap-6 justify-start items-center'>
-                <img src="/dice-roll-shapes.gif" className="h-12"/>
-                <div className="flex flex-col gap-2 justify-start items-center w-[90vw] md:w-[60vw] xl:w-[45vw] 2xl:w-[35vw]">
+                <img src="/dice_roll_colors.gif" className="h-14"/>
+                <div className="flex flex-col gap-4 justify-start items-center w-[90vw] md:w-[60vw] xl:w-[45vw] 2xl:w-[35vw]">
                     <h2 className='text-center text-h4'><span className='text-[var(--yellow-100)]'>CRAFT YOUR DECK</span> FROM AN EVER-GROWING COLLECTION OF DICE</h2>
-                    <p className="normal-text text-center text-base xl:text-xl">Every dice has its purpose, combine and upgrade them to push your powers to the max!</p>
+                    <p className="normal-text text-center text-[18px] 2xl:text-[22px]">Every dice has its purpose, combine and upgrade them to push your powers to the max!</p>
                 </div>
             </div>
             <div className="flex items-center justify-center gap-6 w-screen">
                 <video autoPlay muted loop playsInline className={`h-auto w-[90vw] sm:w-[80vw] lg:w-[60vw] object-cover ${border_type("in")}`}>
-                    <source src="https://sb1vyq0qdx.ufs.sh/f/r6ImCN0Io8R9u8IQ1zXGBr2doCJb8DlZFxnpVmt5W1YjyNg9" type="video/mp4"/>
+                    <source src="https://sb1vyq0qdx.ufs.sh/f/r6ImCN0Io8R9frmNGSQRSQNvItq2ZbKp3LmBC8dhnyFVaEM7" type="video/mp4"/>
                 </video>
             </div>
         </div>

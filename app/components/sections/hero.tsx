@@ -2,6 +2,7 @@
 
 import { motion, useScroll, useTransform } from 'motion/react'
 import { useRef } from 'react'
+import MovingIcon from '../extra/movingIcon';
 
 export default function Hero() {
     
@@ -17,8 +18,8 @@ export default function Hero() {
     return(
         <div className="relative w-screen h-[90vh] sm:h-[115vh] flex flex-col items-center justify-center px-[10vw] py-[10vh] gap-3">
             <div className="flex flex-col items-center justify-center z-10 relative -top-15">
-                <h1 className='text-[5.61rem]'>ATICO</h1>
-                <p className='normal-text text-base xl:text-lg text-center'>VIDEO-GAME STUDIO BASED IN MADRID, SPAIN</p>
+                <h1 className='text-h1'>ATICO</h1>
+                <p className='normal-text text-center text-[18px] 2xl:text-[22px]'>VIDEO-GAME STUDIO BASED IN MADRID, SPAIN</p>
             </div>
             <div ref={container} className="h-full w-screen absolute top-0 left-0 overflow-hidden">
                 <motion.img
@@ -31,6 +32,13 @@ export default function Hero() {
                 className="absolute object-cover bottom-20 sm:bottom-[-20%] md:bottom-[-5%] lg:bottom-[-20%] z-1 left-[-40%] sm:left-[-30%] md:left-[-10%]" src="/hero-background-layer-3.gif"/>
                 <motion.img
                 className="top-0 z-0 absolute left-0 h-full w-full object-cover" src="/hero-background-layer-4.gif"/>
+            </div>
+            <div className='absolute w-screen flex gap-8 items-center justify-center -bottom-10 sm:bottom-[15vh] left-0 z-999 py-5'>
+                {Array(3).fill(null).map((_, i : number) => (
+                    <div key={i}>
+                        <MovingIcon size={5} icon="big_chevron_down" axis="y"/>
+                    </div>
+                ))}
             </div>
         </div>
     )

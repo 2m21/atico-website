@@ -23,9 +23,9 @@ export default function RelicsSection() {
                     </ul>
                 </div>
             </div>
-            <div className="flex flex-col gap-3 justify-start items-center py-12 w-[90vw] md:w-[60vw] xl:w-[45vw] 2xl:w-[35vw]">
+            <div className="flex flex-col gap-4 justify-start items-center py-12 w-[90vw] md:w-[60vw] xl:w-[45vw] 2xl:w-[35vw]">
                 <h2 className='text-center text-h4'><span className='text-[var(--yellow-100)]'>DISCOVER POWERFUL SYNERGIES</span> BY CHOOSING FROM A MYRIAD OF +100 DIFFERENT RELICS.</h2>
-                <p className="normal-text text-center text-base xl:text-xl">Stack their powers and use them to boost your dice and board slots, multiplying the power of your combinations and becoming unstoppable. </p>
+                <p className="normal-text text-center text-[18px] 2xl:text-[22px]">Stack their powers and use them to boost your dice and board slots, multiplying the power of your combinations and becoming unstoppable. </p>
             </div>
             <div className="w-screen flex flex-col gap-5">
                 <div id="relics-bar" className="flex w-screen">

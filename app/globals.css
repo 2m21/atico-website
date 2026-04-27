@@ -172,7 +172,7 @@ h1 {
   text-align: center;
   margin: 0;
   color: white;
-  -webkit-text-stroke: 8px var(--slate-900);
+  -webkit-text-stroke: 10px var(--slate-900);
   paint-order: stroke fill;
   user-select: none;
 }
@@ -200,7 +200,7 @@ h4 {
   line-height: 1.1;
   margin: 0;
   color: white;
-  -webkit-text-stroke: 6px var(--slate-900);
+  -webkit-text-stroke: 8px var(--slate-900);
   paint-order: stroke fill;
   user-select: none;
 }
@@ -209,21 +209,21 @@ h5 {
   line-height: 1.1;
   margin: 0;
   color: white;
-  -webkit-text-stroke: 5px var(--slate-900);
+  -webkit-text-stroke: 6px var(--slate-900);
   paint-order: stroke fill;
   user-select: none;
 }
 
 h6 {
   color: white;
-  -webkit-text-stroke: 4px var(--slate-900);
+  -webkit-text-stroke: 6px var(--slate-900);
   paint-order: stroke fill;
   user-select: none;
 }
 
 .normal-text {
   color: white;
-  -webkit-text-stroke: 3px var(--slate-900);
+  -webkit-text-stroke: 4px var(--slate-900);
   paint-order: stroke fill;
   user-select: none;
 }

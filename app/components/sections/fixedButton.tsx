@@ -162,9 +162,9 @@ export default function FixedButton({link, title, subtitle} : props) {
                                 transition={{duration: 0}}>
                                     <Badge color="yellow" text="NEW!" img="/diamond.png"/> 
                                 </motion.div>
-                                <div className='flex flex-col gap-0 items-start justify-center'>
+                                <div className='flex flex-col items-start justify-center'>
                                     <p className='text-[var(--slate-600)]'>{title}</p>
-                                    <p className='normal-text'>{subtitle}</p>
+                                    <p className='normal-text text-[18px]'>{subtitle}</p>
                                 </div>
                             </div></a>
                             <div className="pr-4 items-center justify-center flex">

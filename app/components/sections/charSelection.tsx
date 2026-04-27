@@ -83,7 +83,7 @@ export default function CharSelection() {
             <img src="transition-6.svg" className="object-cover h-full w-full"/>
         </div>
         <div className='flex flex-col gap-4 justify-start items-center mb-8'>
-            <h3 className='w-[80vw] md:w-[60vw] lg:w-[40vw] text-center text-h4'>CHOOSE YOUR <span className='text-[var(--yellow-100)]'>FROG</span> AND START THE ADVENTURE!</h3>
+            <h3 className='w-[80vw] md:w-[60vw] lg:w-[40vw] text-center text-h4'><span className='text-[var(--yellow-100)]'>CHOOSE YOUR FROG</span> AND START THE ADVENTURE!</h3>
             <div className='flex gap-5 items-center justify-center'>
                 {Array(8).fill(null).map((_, i : number) => (
                     <div key={i}>
