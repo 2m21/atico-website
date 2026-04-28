@@ -43,9 +43,9 @@ export default function Explore() {
     return (
         <div className="w-screen pb-20 flex flex-col justify-start items-center bg-[var(--slate-600)]">
             <div className="h-15 w-screen mb-5">
-                <img src="transition-7.svg" className="object-cover h-full w-full"/>
+                <img src="transition-7.svg" className="object-cover h-full w-full" alt="transition_image_7"/>
             </div>
-            <div className='flex flex-col gap-6 justify-start items-center pb-10'>
+            <div className='flex flex-col gap-8 justify-start items-center pb-10'>
                 <div className='flex gap-3 items-center justify-center'>
                     {potions.map((item, i) => (
                         <motion.img
@@ -61,36 +61,38 @@ export default function Explore() {
                         transition={{duration: 0}}
                         src={item}
                         key={i}
-                        className={`h-16 ${degrees[i]} ${margin_top[i]}`}/>
+                        className={`h-16 md:h-18 xl:h-22 ${degrees[i]} ${margin_top[i]}`}
+                        alt="die_in_the_dungeon_potion"/>
                     ))}
                 </div>
-                <div className="flex flex-col gap-4 justify-start items-center w-[90vw] md:w-[60vw] xl:w-[45vw] 2xl:w-[35vw]">
+                <div className="flex flex-col gap-4 justify-start items-center w-[90vw] md:w-[75vw] xl:w-[60vw] 2xl:w-[50vw]">
                     <h2 className='text-center text-h4'><span className='text-[var(--yellow-100)]'>EXPLORE THE DUNGEON</span> AND ITS UNWELCOMING INHABITANTS</h2>
                     <p className="normal-text text-center text-[18px] 2xl:text-[22px]">Improve the quality of your dice, combine them and acquire powerful relics to defeat the monsters that dwell in the dungeon!</p>
                 </div>
             </div>
-            <div className="flex items-center justify-center gap-6 h-fit w-screen pb-5">
-                <div
-                onClick={handlePrevImg}
-                className='hidden md:flex h-14 w-14 items-center justify-center'>
-                    <MainButton color='yellow' left_img="/arrow-left.svg"/>
+            <div className="flex items-center justify-center w-screen pb-5">
+                <div className='hidden md:flex items-center justify-end w-0 md:w-[9vw] lg:w-[12vw] xl:w-[17vw] h-[40vh] sm:h-[45vh] md:h-[50vh] lg:h-[63vh] xl:h-[75vh]'>
+                    <div onClick={handlePrevImg}>
+                        <MainButton color='yellow' left_img="/arrow-left.svg"/>
+                    </div>
                 </div>
-                <div className='w-[90vw] sm:w-[80vw] md:w-[70vw] min-h-[39vh] sm:min-h-[42vh] md:min-h-[50vh] lg:min-h-[70vh] xl:min-h-[85vh] flex items-center justify-center overflow-hidden'>
+                <div className='relative flex-1 px-6 flex items-center justify-center overflow-hidden'>
                     <motion.img
                     src={images[image]}
-                    className={`h-full w-full object-cover ${border_type("in")}`}
+                    className={`h-full w-auto object-cover ${border_type("in")}`}
                     initial={{x: direction > 0 ? 120 : -120, opacity: 0}}
                     animate={{x: 0, opacity: 1}}
                     exit={{x: direction > 0 ? -120 : 120, opacity: 0}}
                     custom={direction}
                     key={images[image]}
                     transition={{duration: 0.25, ease: [.15,.18,.13,1]}}
+                    alt="die_in_the_dungeon_screenshot"
                     />
                 </div>
-                <div
-                onClick={handleNextImg}
-                className='hidden md:flex h-14 w-14 items-center justify-center'>
-                    <MainButton color='yellow' left_img="/arrow-right.svg"/>
+                <div className='hidden md:flex items-center justify-start w-0 md:w-[9vw] lg:w-[12vw] xl:w-[17vw] h-[40vh] sm:h-[45vh] md:h-[50vh] lg:h-[63vh] xl:h-[75vh]'>
+                    <div onClick={handleNextImg}>
+                        <MainButton color='yellow' left_img="/arrow-right.svg"/>
+                    </div>
                 </div>
             </div>
             <div className='md:hidden flex gap-3 items-center justify-center'>

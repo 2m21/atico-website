@@ -4,7 +4,7 @@ import { useState, useEffect } from 'react'
 
 interface props {
     size: number,
-    icon: "arrow_right" | "arrow_left" | "arrow_up" | "arrow_down" | "big_arrow_right" | "big_chevron_down" | "diamond" | "black_arrow",
+    icon: "arrow_right" | "arrow_left" | "arrow_up" | "arrow_down" | "big_arrow_right" | "big_chevron_down" | "diamond",
     axis: "y" | "x",
     delay?: number,
 }
@@ -44,7 +44,6 @@ export default function MovingIcon({size, icon, axis, delay} : props) {
         if(icon_variant === "big_arrow_right") return "/big-arrow-white.svg";
         if(icon_variant === "big_chevron_down") return "/big-chevron-white.svg";
         if(icon_variant === "diamond") return "/diamond.png";
-        if(icon_variant === "black_arrow") return "/arrow-down-black.svg";
     };
 
     return(
@@ -53,7 +52,7 @@ export default function MovingIcon({size, icon, axis, delay} : props) {
         animate={move ? "default" : "move"}
         transition={{duration: 0, delay: delay}}
         >
-            <img className={`h-${size}`} src={choose_icon(icon)}/>
+            <img className={`h-${size}`} src={choose_icon(icon)} alt="moving_icon"/>
         </motion.div>
     )
 }

@@ -31,7 +31,7 @@ export default function Footer() {
         <div className="bg-[var(--slate-800)] w-screen z-1000 grid grid-cols-1 grid-rows-[auto_auto] gap-5 p-10">
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-[3fr_2fr] grid-rows-[auto_auto] md:grid-rows-1 gap-5">
                 <div className={`flex justify-between items-end p-5 w-full bg-[var(--slate-900)] ${border_type("in")}`}>
-                    <img src="/atico-logo.png" className="w-25"/>
+                    <img src="/atico-logo.png" className="w-25" alt="atico_logo"/>
                     <h5 className="text-h6 xl:text-h5">© 2026 Atico Games SL</h5>
                 </div>
                 <div className={`grid grid-cols-1 grid-rows-[auto_auto] p-5 gap-5 w-full bg-[var(--slate-900)] ${border_type("in")}`}>

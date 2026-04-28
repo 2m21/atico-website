@@ -61,7 +61,7 @@ export default function Reviews() {
                     <ReviewCard color="yellow" review_author={review_data[6].author} review_time={review_data[6].time} review_title={review_data[6].title}/>
                 </div>
                 <div className={`flex flex-col px-5 gap-2 w-full items-center justify-center bg-[var(--slate-600)] ${border_type("out")}`}>
-                    <img src="/heart-icon.svg" className='h-12'/>
+                    <img src="/heart-icon.svg" className='h-12' alt="heart_icon"/>
                     <h5 className="text-center text-h5 2xl:text-h4"><span className="text-[var(--yellow-100)]">92% positive score</span>, 2000+ reviews on steam</h5>
                 </div>
                 <div className="w-full h-full hidden lg:block">
@@ -69,7 +69,7 @@ export default function Reviews() {
                 </div>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 grid-rows-2 gap-2 px-[5vw] mb-10 w-screen h-[50vh]">
-                                <div className="w-full h-full">
+                <div className="w-full h-full">
                     <ReviewCard color="yellow" review_author={review_data[8].author} review_time={review_data[8].time} review_title={review_data[8].title}/>
                 </div>
                 <div className="w-full h-full">

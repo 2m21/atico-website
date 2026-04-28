@@ -19,7 +19,7 @@ export default function ReviewCard({color, review_title, review_time, review_aut
         <div className={`flex flex-col h-full gap-4 justify-between items-start bg-[var(--slate-700)] ${border_type("in")}`}>
             <p className='p-3 text-[var(--slate-50)] text-lg 2xl:text-xl line-clamp-3'>{review_title}</p>
             <div className='flex gap-3 px-3 py-5 w-full bg-[var(--slate-800)]'>
-                <img src="/icon-thumb.svg" className="h-5"/>
+                <img src="/icon-thumb.svg" className="h-5" alt="thumbs_up"/>
                 <p className="text-[var(--slate-50)] line-clamp-1"><span className='text-[var(--yellow-100)]'>{review_author}</span>, {review_time} hours played</p>
             </div>
         </div>

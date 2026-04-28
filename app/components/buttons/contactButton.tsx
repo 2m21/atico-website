@@ -195,7 +195,7 @@ export default function ContactButton(props:any) {
                 transition={{duration: 0.18, ease: [.15,.18,.13,1]}}
                 id="main-button-center"
                 className={`flex gap-3 items-center justify-start p-2.5 select-none uppercase overflow-hidden ${color_selector({id: "", color: props.color})}`}>
-                    {props.img && <img src={props.img} className='h-5'/>}
+                    {props.img && <img src={props.img} className='h-5' alt="contact_image"/>}
                         <motion.p
                         initial={{x: 10}}
                         exit={{x: 10}}

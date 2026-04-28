@@ -67,7 +67,7 @@ export default function BigBadge(props: any) {
                 <div
                 id="badge-center"
                 className={`big-badge-text ${color_selector({id: "", color: props.color})}`}>
-                    {props.img && <img src={props.img} className='h-8'/>}
+                    {props.img && <img src={props.img} className='h-8' alt="big_badge_image"/>}
                     {props.text && <h6>{props.text}</h6>}
                 </div>
                 {Array(2).fill(null).map((_, i : number) => (

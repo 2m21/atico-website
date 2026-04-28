@@ -9,7 +9,7 @@ export default function EndSection() {
                 <span className="z-10"><MainButton text="Get on Steam" color='yellow' left_img="/steam.svg" link="https://store.steampowered.com/app/2026820/Die_in_the_Dungeon/"/></span>
                 <span className="z-9 h-full w-full bg-black opacity-25 absolute top-0 left-0"></span>
             </div>
-            <img className="absolute h-full w-full object-cover" src="https://sb1vyq0qdx.ufs.sh/f/r6ImCN0Io8R95UnQ1r6YKkuU0vQJZHmX8bipzRrO5ta9oNyD"/>
+            <img className="absolute h-full w-full object-cover" src="https://sb1vyq0qdx.ufs.sh/f/r6ImCN0Io8R95UnQ1r6YKkuU0vQJZHmX8bipzRrO5ta9oNyD" alt="die_in_the_dungeon_artwork"/>
         </div>
     )
 }

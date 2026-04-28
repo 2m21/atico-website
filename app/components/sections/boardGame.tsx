@@ -41,7 +41,7 @@ export default function BoardGame() {
                 </div>
             <div className="flex flex-col gap-5 items-center justify-center">
                 <div className={`${border_type("in")}`}>
-                    <img src="https://sb1vyq0qdx.ufs.sh/f/r6ImCN0Io8R9KDAE2doCW9JguT0x35vFeZtPUD8yMqz67cBn" className="w-auto object-contain"/>
+                    <img src="https://sb1vyq0qdx.ufs.sh/f/r6ImCN0Io8R9KDAE2doCW9JguT0x35vFeZtPUD8yMqz67cBn" className="w-auto object-contain" alt="die_in_the_dungeon_board_game"/>
                 </div>
                 <div className='flex flex-col gap-2 items-center justify-center'>
                     <MainButton color='yellow' text="Follow on Kickstarter" type="fit" link="https://www.kickstarter.com/projects/roomizgames/die-in-the-dungeon-the-board-game"/>

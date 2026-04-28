@@ -80,7 +80,7 @@ export default function CharSelection() {
     return (
     <div className='w-screen pb-20 flex flex-col justify-start items-center bg-[var(--slate-700)]'>
         <div className="h-15 w-screen mb-20">
-            <img src="transition-6.svg" className="object-cover h-full w-full"/>
+            <img src="transition-6.svg" className="object-cover h-full w-full" alt="transition_frame_6"/>
         </div>
         <div className='flex flex-col gap-4 justify-start items-center mb-8'>
             <h3 className='w-[80vw] md:w-[60vw] lg:w-[40vw] text-center text-h4'><span className='text-[var(--yellow-100)]'>CHOOSE YOUR FROG</span> AND START THE ADVENTURE!</h3>
@@ -104,6 +104,7 @@ export default function CharSelection() {
                 onClick={() => handleClick(char)}
                 className='w-full h-full object-cover absolute top-0 left-0'
                 transition={{duration: 0.12, ease: [.15,.18,.13,1]}}
+                alt={`die_in_the_dungeon_char_gif_${chars[char].name}`}
                 />
             </div>
             <div className='grid grid-cols-1 grid-rows-[auto_auto] gap-2 sm:gap-5'>
@@ -127,6 +128,7 @@ export default function CharSelection() {
                                     className='h-16 w-12 object-cover'
                                     whileHover={{y: -4}}
                                     transition={{duration: 0.16, ease: [.15,.18,.13,1]}}
+                                    alt="die_in_the_dungeon_dice_image"
                                     />
                                     {diceHovered === i && <p key={i} className='text-white text-sm absolute -top-7 left-1/2 -translate-x-1/2 mx-auto px-3 py-0.5 bg-[var(--slate-950)] rounded-full whitespace-nowrap'>{chars[char].dice_description[i]}</p>}
                                 </div>

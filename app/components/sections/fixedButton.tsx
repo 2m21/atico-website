@@ -169,7 +169,7 @@ export default function FixedButton({link, title, subtitle} : props) {
                             </div></a>
                             <div className="pr-4 items-center justify-center flex">
                                 <div onClick={() => setIsClicked(true)}>
-                                    <img className='h-5' src="/xmark.svg"/>
+                                    <img className='h-5' src="/xmark.svg" alt="x_close"/>
                                 </div>
                             </div>
                             {Array(2).fill(null).map((_, i : number) => (

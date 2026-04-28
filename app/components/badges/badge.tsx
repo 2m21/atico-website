@@ -67,7 +67,7 @@ export default function Badge(props: any) {
                 <div
                 id="badge-center"
                 className={`badge-text ${color_selector({id: "", color: props.color})}`}>
-                    {props.img && <img src={props.img} className='h-5'/>}
+                    {props.img && <img src={props.img} className='h-5' alt="badge_image"/>}
                     {props.text && <p>{props.text}</p>}
                 </div>
                 {Array(2).fill(null).map((_, i : number) => (

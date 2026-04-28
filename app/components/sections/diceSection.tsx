@@ -10,7 +10,7 @@ export default function DiceSection() {
     return(
         <div className="w-screen py-20 gap-10 flex flex-col justify-start items-center bg-[var(--slate-600)]">
             <div className='flex flex-col gap-6 justify-start items-center'>
-                <img src="/dice_roll_colors.gif" className="h-14"/>
+                <img src="/dice_roll_colors.gif" className="h-14 md:h-16 xl:h-18" alt="dice_roll_colors"/>
                 <div className="flex flex-col gap-4 justify-start items-center w-[90vw] md:w-[60vw] xl:w-[45vw] 2xl:w-[35vw]">
                     <h2 className='text-center text-h4'><span className='text-[var(--yellow-100)]'>CRAFT YOUR DECK</span> FROM AN EVER-GROWING COLLECTION OF DICE</h2>
                     <p className="normal-text text-center text-[18px] 2xl:text-[22px]">Every dice has its purpose, combine and upgrade them to push your powers to the max!</p>

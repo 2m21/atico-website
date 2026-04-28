@@ -184,9 +184,9 @@ export default function MainButton({link, text, color, left_img, right_img, type
                 <div
                 id="main-button-center"
                 className={`main-button-text ${type === 'fill' ? "w-full" : "w-fit"} ${color_selector({id: "", color: color})}`}>
-                    {left_img && <img src={left_img} className='h-5'/>}
+                    {left_img && <img src={left_img} className='h-5' alt="left_image_button"/>}
                     {text && <p>{text}</p>}
-                    {right_img && <img src={right_img} className='h-5'/>}
+                    {right_img && <img src={right_img} className='h-5' alt="right_image_button"/>}
                 </div>
                 {Array(2).fill(null).map((_, i : number) => (
                     <motion.div

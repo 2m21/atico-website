@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Atico",
-  description: "Hi, we are Atico, a videogame studio based in Madrid, Spain. We are the developers behind the roguelite game Die in the Dungeon.",
+  title: "ATICO",
+  description: "Hi, we are ATICO, a videogame studio based in Madrid, Spain. We are the developers behind the roguelite game Die in the Dungeon.",
 };
 
 export default function RootLayout({
