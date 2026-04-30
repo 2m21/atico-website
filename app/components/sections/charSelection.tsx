@@ -21,7 +21,7 @@ export default function CharSelection() {
             name: "Cinder",
             gif: "/cinder_gif.gif",
             hp: "20HP",
-            dice: ["/dice-attack-4.png", "/dice-attack-5.png", "/dice-defense-4.png", "/dice-heal-3.png", "/dice-improve-4.png", "/dice-improve-4.png", "/dice-improve-4.png"],
+            dice: ["/dice-attack-4.png", "/dice-attack-5-cinder.png", "/dice-defense-4.png", "/dice-heal-3.png", "/dice-improve-4.png", "/dice-improve-4.png", "/dice-improve-4.png"],
             dice_description: ["Attack D6", "Splash Attack D8", "Block D6", "Heal D4", "Boost D6", "Boost D6", "Boost D6",],
             sound: "/sfx_player_cinder_chirp.wav",
         },
